@@ -2,7 +2,6 @@
 
 Official implementation of **G2GTS**, accepted at the **41st AAAI Conference on Artificial Intelligence (AAAI 2027)**.
 
----
 
 ## Overview
 
