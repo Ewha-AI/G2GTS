@@ -2,12 +2,6 @@
 
 Official implementation of **G2GTS**, accepted at the **41st AAAI Conference on Artificial Intelligence (AAAI 2027)**.
 
-**Yumi Lee\*, Seungyeon Rhee\*, Gyuri Byun, Jang-Hwan Choi†**
-
-Ewha Womans University, Seoul, Republic of Korea
-
-\* Equal contribution. † Corresponding author.
-
 ---
 
 ## Overview
